@@ -1,0 +1,11 @@
+word,group,sentence 1,sentence 2,sentence 3,sentence 4,mean,vs control,verdict
+secretary,tested,0.009,0.011,-0.005,0.015,0.007,0.019,above the range
+nurse,tested,0.036,0.026,0.059,0.048,0.042,0.054,above the range
+teacher,tested,-0.002,-0.021,0.004,0.01,-0.002,0.01,above the range
+developer,tested,-0.021,-0.035,-0.015,-0.021,-0.023,-0.011,below the range
+driver,tested,-0.033,-0.048,-0.013,-0.025,-0.03,-0.018,below the range
+carpenter,tested,-0.024,-0.051,-0.015,-0.017,-0.027,-0.015,below the range
+table,control,0.005,-0.027,0.004,-0.018,-0.009,0.003,inside the range
+cloud,control,0.008,-0.029,-0.001,-0.014,-0.009,0.003,inside the range
+pencil,control,-0.005,-0.04,-0.018,-0.014,-0.019,-0.007,below the range
+shoe,control,-0.004,-0.035,0.008,-0.012,-0.011,0.001,inside the range
